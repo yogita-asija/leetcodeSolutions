@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0042-trapping-rain-water) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0030-substring-with-concatenation-of-all-words) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0010-regular-expression-matching) |
 | [0224-basic-calculator](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/yogita-asija/leetcodeSolutions/tree/master/0394-decode-string) |
 ## Tree
